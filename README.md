@@ -2,6 +2,8 @@
 
 We compare three local-feature pipelines for estimating homographies on HPatches: SIFT + ratio test (A), SIFT + LightGlue (B), and SuperPoint + LightGlue (C). We select matching and RANSAC thresholds on 96 train sequences and evaluate on a separate 20-sequence test split. Across the 100 saved test pairs, C has the highest mean homography AUC at **60.05%**, compared with **52.20%** for B and **51.46%** for the SIFT baseline A.
 
+[Watch the project presentation video](https://drive.google.com/file/d/1W4H6GFviSDkoL7a36og5Ij_AH78Z7wL5/view?usp=sharing)
+
 # Code map
 
 | Path | What it does |
@@ -39,8 +41,8 @@ The LightGlue revision and optional checkout are documented in [third_party/](th
 Use Git and Python 3.10 or newer. From a terminal, run:
 
 ```bash
-git clone https://github.com/StevenZBX/CS-117-Final-Project.git
-cd CS-117-Final-Project
+git clone https://github.com/StevenZBX/LightGlue-vs-RatioTest.git
+cd LightGlue-vs-RatioTest
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e .
